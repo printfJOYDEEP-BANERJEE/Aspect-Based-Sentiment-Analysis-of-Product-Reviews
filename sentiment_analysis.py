@@ -12,7 +12,7 @@ from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 
 stemmer=PorterStemmer()
 stop_words=set(stopwords.words('english'))
-
+git branch -M main
 aspects = ['cooler', 'sound', 'speed', 'performance', 'price', 'design', 'speaker', 'quality', 'battery backup']
 
 aspect_sentiment_scores = defaultdict(list)
